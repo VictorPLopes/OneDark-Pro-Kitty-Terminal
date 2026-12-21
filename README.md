@@ -1,24 +1,16 @@
-# One Dark Pro Theme for Kitty
+# ARCHIVED - OBSOLETE
 
-## [GitHub Repo](https://github.com/VictorPLopes/OneDark-Pro-Kitty-Terminal)
+**The source code for OneDark-Pro Kitty has been moved to [OneDark-Pro Terminal](https://github.com/VictorPLopes/OneDark-Pro-Terminal/)**, which also includes themes for many other terminal apps. These files were also added to the broader [iTerm Color Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) repo.
 
-I like to keep my software consistent and uniform, which is why I try to use the same theme on most of my apps. This is why I made a Windows Terminal theme inspired by my favorite theme, [Binaryify's One Dark Pro theme for Visual Studio Code](https://github.com/Binaryify/OneDark-Pro). There is already a One Dark implementation bundled with Windows Terminal, "One Half Dark", but it's not exactly the same as Binaryify's.
+Besides, this theme has been added to the [official Kitty themes](https://github.com/kovidgoyal/kitty-themes), so **there's no need to add it separately**.
+
+**The documentation below is heavily outdated and the code here will not receive further updates**, so please **follow the aforementioned repositories** for updates to this theme. This repository will still be kept in the public archive, as it also contains my configuration file for Kitty (which won't be updated either, since I've long migrated to Ghostty).
+
+# OneDark-Pro Theme for Kitty
+
+I like to keep my software consistent and uniform, which is why I try to use the same theme on most of my apps. This is why I made a Kitty color scheme inspired by my favorite theme, [Binaryify's OneDark-Pro theme for Visual Studio Code](https://github.com/Binaryify/OneDark-Pro).
 
 ![Kitty Terminal](./screenshots/one-dark-pro.png)
-
-## VictorPL's One Dark Collection
-
-- [One Dark Pro for Visual Studio Code (by Binaryify)](https://github.com/Binaryify/OneDark-Pro)
-- [One Dark Pro for Visual Studio (by Binaryify)](https://marketplace.visualstudio.com/items?itemName=zhuangtongfa.onedarkpro)
-- [One Dark Pro for Windows Terminal](https://github.com/VictorPLopes/OneDark-Pro-Windows-Terminal)
-- [One Dark Pro for Kitty Terminal](https://github.com/VictorPLopes/OneDark-Pro-Kitty-Terminal)
-- [One Dark Pro for Chromium Browsers](https://github.com/VictorPLopes/OneDark-Pro-Chromium)
-- [One Dark Pro for Starship Prompt](https://github.com/VictorPLopes/OneDark-Pro-Starship)
-- [One Dark Pro for Neovim (by olimorris)](https://github.com/olimorris/onedarkpro.nvim)
-- [One Dark Pro for iTerm (by chinhsuanwu)](https://github.com/chinhsuanwu/one-dark-pro-iterm)
-- [One Dark for JetBrains IDEs (by Mark Skelton)](https://plugins.jetbrains.com/plugin/11938-one-dark-theme)
-
-![One Dark Pro Collection](./screenshots/one-dark-pro-collection.png)
 
 ## Screenshots
 
@@ -28,7 +20,7 @@ I like to keep my software consistent and uniform, which is why I try to use the
 
 ## Pre-requisites
 
-- If you are using the Starship Prompt, [my One Dark Pro preset for Starship](https://github.com/VictorPLopes/OneDark-Pro-Starship) is highly recommended. If you aren't, you can still use the theme, but it won't be as consistent and I highly recommend you give Starship a try.
+- If you are using the Starship Prompt, [my OneDark-Pro preset for Starship](https://github.com/VictorPLopes/OneDark-Pro-Starship) is highly recommended. If you aren't, you can still use the theme, but it won't be as consistent and I highly recommend you give Starship a try.
 
 ## How to install
 
@@ -88,8 +80,8 @@ wget "https://raw.githubusercontent.com/VictorPLopes/OneDark-Pro-Kitty-Terminal/
 
 ## Support me
 
-If you like this theme, and my work, you can always support me via **[Ko-fi](https://ko-fi.com/victorplopes)**. If I get enough support, I will pay the developer registration fee and publish my port of the One Dark Pro theme for Chromium Browsers on the Chrome Web Store.
-</br>
+If you like this theme, and my work, you can always support me via **[Ko-fi](https://ko-fi.com/victorplopes)**.
+
 <a href='https://ko-fi.com/S6S7DTZCA' target='_blank'><img height='36' style='border:0px;height:36px;' src='https://storage.ko-fi.com/cdn/kofi2.png?v=3' border='0' alt='Buy Me a Coffee at ko-fi.com' /></a>
 
 ## [CHANGELOG](./CHANGELOG.md)
